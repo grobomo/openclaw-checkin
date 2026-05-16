@@ -7,19 +7,19 @@ CLAUDE.md instructions, or manually.
 
 Usage:
     # Report task completion
-    python claude-checkin.py --status done --task T035 --detail "PR #17, 12/12 tests pass"
+    python openclaw-checkin.py --status done --task T035 --detail "PR #17, 12/12 tests pass"
 
     # Report a blocker
-    python claude-checkin.py --status blocked --task T036 --detail "MS Graph token expired"
+    python openclaw-checkin.py --status blocked --task T036 --detail "MS Graph token expired"
 
     # Report progress mid-task
-    python claude-checkin.py --status progress --task T035 --detail "watchdog installed, running tests"
+    python openclaw-checkin.py --status progress --task T035 --detail "watchdog installed, running tests"
 
     # Report test results
-    python claude-checkin.py --status tests --task T035 --detail "12/12 pass, 0 fail"
+    python openclaw-checkin.py --status tests --task T035 --detail "12/12 pass, 0 fail"
 
     # Free-form message
-    python claude-checkin.py --message "Starting work on openclaw project, 3 tasks queued"
+    python openclaw-checkin.py --message "Starting work on openclaw project, 3 tasks queued"
 
 Environment:
     OPENCLAW_URL     API endpoint (default: http://localhost:18789/v1/chat/completions)
